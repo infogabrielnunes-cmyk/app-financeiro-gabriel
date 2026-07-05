@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "devCommand": "npm run dev",
+  "env": {
+    "VITE_MP_ACCESS_TOKEN": "@mp_access_token"
+  },
+  "framework": "vite"
+}
